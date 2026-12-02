@@ -65,21 +65,23 @@ The dashboard includes four interactive report pages covering executive performa
 
 ##  Dashboard Preview
 
+## Dashboard Screenshots
+
 ### 1. Executive Dashboard
 
-![Executive Dashboard](Executive_dashboard.png)
+![Executive Dashboard](Screenshots/Executive_dashboard.png)
 
 ### 2. Product Performance & Target Analysis
 
-![Product Analysis](Product.png)
+![Product Analysis](Screenshots/Product.png)
 
 ### 3. Geographical Sales Analysis
 
-![Geographical Analysis](Map.png)
+![Geographical Analysis](Screenshots/Map.png)
 
 ### 4. Customer Analytics
 
-![Customer Analytics](Customer.png)
+![Customer Analytics](Screenshots/Customer.png)
 
 ##  Key Business Insights
 
