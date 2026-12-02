@@ -77,7 +77,7 @@ The dashboard includes four interactive report pages covering executive performa
 
 ### 3. Geographical Sales Analysis
 
-![Geographical Analysis](Screenshots/Map.png)
+![Map Analysis](Screenshots/map.png)
 
 ### 4. Customer Analytics
 
